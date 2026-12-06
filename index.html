@@ -2,207 +2,125 @@
 <!DOCTYPE html>
 <html lang="bn">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Online Shop | অনলাইন শপ</title>
-  <meta name="description" content="Online Shop - সারা বাংলাদেশে অনলাইন শপিং ও হোম ডেলিভারি।">
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: Arial, sans-serif;
-      background: #f5f6fa;
-      color: #182033;
-    }
-    header {
-      background: #071b3a;
-      color: white;
-      text-align: center;
-      padding: 30px 15px;
-    }
-    header h1 {
-      color: #e5bd62;
-      font-size: 32px;
-      margin-bottom: 8px;
-    }
-    header p { font-size: 15px; }
-    nav {
-      background: #102b50;
-      padding: 13px;
-      text-align: center;
-    }
-    nav a {
-      color: white;
-      text-decoration: none;
-      margin: 8px;
-      font-size: 14px;
-    }
-    .hero {
-      text-align: center;
-      padding: 35px 15px;
-      background: white;
-    }
-    .hero h2 {
-      color: #071b3a;
-      margin-bottom: 12px;
-    }
-    .hero p { line-height: 1.7; }
-    .btn {
-      display: inline-block;
-      background: #d6a943;
-      color: #071b3a;
-      padding: 12px 20px;
-      margin: 12px 5px 0;
-      border-radius: 7px;
-      text-decoration: none;
-      font-weight: bold;
-    }
-    .whatsapp {
-      background: #168b50;
-      color: white;
-    }
-    .section {
-      max-width: 1100px;
-      margin: auto;
-      padding: 30px 15px;
-    }
-    .section h2 {
-      text-align: center;
-      color: #071b3a;
-      margin-bottom: 22px;
-    }
-    .search {
-      display: block;
-      width: 100%;
-      max-width: 500px;
-      margin: 0 auto 25px;
-      padding: 13px;
-      border: 1px solid #ccc;
-      border-radius: 7px;
-      font-size: 16px;
-    }
-    .categories {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
-      gap: 13px;
-    }
-    .category {
-      background: white;
-      padding: 20px 10px;
-      text-align: center;
-      border-radius: 9px;
-      box-shadow: 0 2px 8px #00000012;
-      border-bottom: 3px solid #d6a943;
-      font-weight: bold;
-    }
-    .products {
-      background: white;
-      border-radius: 10px;
-      padding: 25px;
-      text-align: center;
-      line-height: 1.8;
-    }
-    footer {
-      background: #071b3a;
-      color: white;
-      text-align: center;
-      padding: 25px 12px;
-      line-height: 2;
-    }
-    footer a { color: #e5bd62; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Online Shop - Kids Hoodie Set</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f5f6fa;color:#182033}
+header{background:#071b3a;color:white;text-align:center;padding:25px}
+header h1{color:#e5bd62;margin:0}
+nav{background:#102b50;padding:13px;text-align:center}
+nav a{color:white;text-decoration:none;margin:10px}
+.container{max-width:950px;margin:auto;padding:20px 14px}
+h2{color:#071b3a}
+.card{background:white;padding:18px;border-radius:12px;margin-bottom:20px;box-shadow:0 2px 10px #0001}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.gallery img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:8px}
+.price{font-size:30px;color:#168b50;font-weight:bold}
+.btn{display:block;text-align:center;background:#168b50;color:white;padding:15px;border-radius:8px;text-decoration:none;font-weight:bold;margin-top:15px}
+table{width:100%;border-collapse:collapse;margin-top:12px}
+td,th{border:1px solid #ddd;padding:9px;text-align:center}
+th{background:#102b50;color:white}
+footer{background:#071b3a;color:white;text-align:center;padding:25px}
+</style>
 </head>
 <body>
 
 <header>
-  <h1>ONLINE SHOP</h1>
-  <p>আপনার পছন্দের পণ্য, এখন অনলাইনেই</p>
+<h1>ONLINE SHOP</h1>
+<p>আপনার পছন্দের পণ্য, এখন অনলাইনেই</p>
 </header>
 
 <nav>
-  <a href="#home">হোম</a>
-  <a href="#categories">ক্যাটাগরি</a>
-  <a href="#products">পণ্য</a>
-  <a href="#contact">যোগাযোগ</a>
+<a href="#home">হোম</a>
+<a href="#product">পণ্য</a>
+<a href="#contact">যোগাযোগ</a>
 </nav>
 
-<section class="hero" id="home">
-  <h2>স্বাগতম Online Shop-এ</h2>
-  <p>পোশাক, ফ্যাশন, গ্যাজেটসহ বিভিন্ন প্রয়োজনীয় পণ্য কিনুন সহজেই।</p>
-  <p>সারা বাংলাদেশে হোম ডেলিভারি।</p>
-  <a class="btn whatsapp"
-     href="https://wa.me/8801952333364?text=আসসালামু%20আলাইকুম,%20আমি%20Online%20Shop%20থেকে%20পণ্য%20কিনতে%20চাই।"
-     target="_blank">WhatsApp-এ অর্ডার করুন</a>
+<main class="container" id="home">
+
+<section class="card" id="product">
+<h2>Stylish Trendy Kids Hoodie Set</h2>
+<p>প্রিমিয়াম কোয়ালিটির বাচ্চাদের শীতের হুডি ও প্যান্ট সেট।</p>
+
+<div class="gallery">
+<img src="images/1792569869_L_1.jpeg" alt="Kids Hoodie 1">
+<img src="images/1792569869_L_2.jpeg" alt="Kids Hoodie 2">
+<img src="images/1792569869_L_3.jpeg" alt="Kids Hoodie 3">
+<img src="images/1792569869_L_4.jpeg" alt="Kids Hoodie 4">
+<img src="images/1792569869_L_5.jpeg" alt="Kids Hoodie 5">
+<img src="images/1792569869_L_6.jpeg" alt="Kids Hoodie 6">
+<img src="images/1792569869_L_7.jpeg" alt="Kids Hoodie 7">
+<img src="images/1792569869_L_8.jpeg" alt="Kids Hoodie 8">
+<img src="images/1792569869_L_9.jpeg" alt="Kids Hoodie 9">
+<img src="images/1792569869_L_10.jpeg" alt="Kids Hoodie 10">
+<img src="images/1792569869_L_11.jpeg" alt="Kids Hoodie 11">
+<img src="images/1792569869_L_12.jpeg" alt="Kids Hoodie 12">
+</div>
+
+<p class="price">৳৬৫০</p>
+<p>ডেলিভারি চার্জ আলাদা প্রযোজ্য হতে পারে।</p>
+
+<a class="btn"
+href="https://wa.me/8801952333364?text=আসসালামু%20আলাইকুম,%20আমি%20Stylish%20Trendy%20Kids%20Hoodie%20Set%20অর্ডার%20করতে%20চাই।%20দাম%20৬৫০%20টাকা।"
+target="_blank">
+WhatsApp-এ অর্ডার করুন
+</a>
 </section>
 
-<section class="section" id="categories">
-  <h2>আমাদের পণ্যের ক্যাটাগরি</h2>
-  <input class="search" id="searchBox"
-    type="text" placeholder="ক্যাটাগরি খুঁজুন...">
-
-  <div class="categories" id="categoryList">
-    <div class="category">পুরুষদের পোশাক</div>
-    <div class="category">মেয়েদের পোশাক</div>
-    <div class="category">শীতের পোশাক</div>
-    <div class="category">হুডি ও জ্যাকেট</div>
-    <div class="category">শাড়ি ও থ্রিপিস</div>
-    <div class="category">বোরকা, হিজাব ও নিকাব</div>
-    <div class="category">পাঞ্জাবি</div>
-    <div class="category">বাচ্চাদের পোশাক</div>
-    <div class="category">কম্বল ও বেডশিট</div>
-    <div class="category">ঘর সাজানোর পণ্য</div>
-    <div class="category">ঘড়ি ও স্মার্টওয়াচ</div>
-    <div class="category">মোবাইল গ্যাজেট</div>
-    <div class="category">হেডফোন ও স্পিকার</div>
-    <div class="category">পাওয়ার ব্যাংক</div>
-    <div class="category">বিউটি ও পার্সোনাল কেয়ার</div>
-    <div class="category">ব্যাগ ও এক্সেসরিজ</div>
-    <div class="category">খেলনা ও স্পোর্টস</div>
-    <div class="category">গিফট আইটেম</div>
-    <div class="category">ছাতা ও রেইনকোট</div>
-  </div>
+<section class="card">
+<h2>পণ্যের বিস্তারিত</h2>
+<p><b>পণ্যের নাম:</b> Stylish Trendy Kids Hoodie Set</p>
+<p><b>SKU:</b> 33873</p>
+<p><b>Post ID:</b> 1792569869</p>
+<p><b>ফেব্রিক:</b> One Side Brush Premium Quality</p>
+<p><b>হুডি ও প্যান্ট:</b> 280–300 GSM</p>
+<p><b>প্রিন্ট:</b> Premium Quality DTF Print</p>
+<p><b>উপযোগী:</b> ১–১০ বছরের ছেলে ও মেয়ে</p>
 </section>
 
-<section class="section" id="products">
-  <h2>আমাদের পণ্যসমূহ</h2>
-  <div class="products">
-    <h3>পণ্য খুব শীঘ্রই যুক্ত করা হবে</h3>
-    <p>আপনার পছন্দের পণ্য সম্পর্কে জানতে WhatsApp-এ যোগাযোগ করুন।</p>
-    <a class="btn whatsapp"
-       href="https://wa.me/8801952333364?text=আমি%20পণ্যের%20বিস্তারিত%20জানতে%20চাই।"
-       target="_blank">পণ্যের বিস্তারিত জানতে</a>
-  </div>
+<section class="card">
+<h2>হুডির সাইজ চার্ট</h2>
+<table>
+<tr><th>বয়স</th><th>বডি</th><th>লম্বা</th></tr>
+<tr><td>১–২ বছর</td><td>২৪</td><td>১৪</td></tr>
+<tr><td>৩–৪ বছর</td><td>২৬</td><td>১৬</td></tr>
+<tr><td>৫–৬ বছর</td><td>২৮</td><td>১৮</td></tr>
+<tr><td>৭–৮ বছর</td><td>৩০</td><td>২০</td></tr>
+<tr><td>৯–১০ বছর</td><td>৩২</td><td>২২</td></tr>
+</table>
+<p>সব মাপ ইঞ্চিতে দেওয়া হয়েছে।</p>
 </section>
 
-<section class="section" id="contact">
-  <h2>আমাদের সাথে যোগাযোগ</h2>
-  <div class="products">
-    <p>WhatsApp: 01952333364</p>
-    <a class="btn whatsapp"
-       href="https://wa.me/8801952333364"
-       target="_blank">WhatsApp-এ মেসেজ দিন</a>
-  </div>
+<section class="card">
+<h2>প্যান্টের সাইজ চার্ট</h2>
+<table>
+<tr><th>বয়স</th><th>কোমর</th><th>লম্বা</th></tr>
+<tr><td>১–২ বছর</td><td>১৭</td><td>১৮</td></tr>
+<tr><td>৩–৪ বছর</td><td>১৯</td><td>২১</td></tr>
+<tr><td>৫–৬ বছর</td><td>২১</td><td>২৪</td></tr>
+<tr><td>৭–৮ বছর</td><td>২৩</td><td>২৭</td></tr>
+<tr><td>৯–১০ বছর</td><td>২৫</td><td>৩০</td></tr>
+</table>
+<p>সব মাপ ইঞ্চিতে দেওয়া হয়েছে।</p>
 </section>
+
+<section class="card" id="contact">
+<h2>যোগাযোগ</h2>
+<p>WhatsApp: 01952333364</p>
+<a class="btn" href="https://wa.me/8801952333364" target="_blank">
+আমাদের সাথে যোগাযোগ করুন
+</a>
+</section>
+
+</main>
 
 <footer>
-  <h3>ONLINE SHOP</h3>
-  <p>আপনার বিশ্বস্ত অনলাইন শপিং ঠিকানা</p>
-  <p>সারা বাংলাদেশে হোম ডেলিভারি</p>
-  <p>© 2026 Online Shop. All Rights Reserved.</p>
+<h3>ONLINE SHOP</h3>
+<p>সারা বাংলাদেশে হোম ডেলিভারি</p>
+<p>© 2026 Online Shop</p>
 </footer>
-
-<script>
-  const searchBox = document.getElementById("searchBox");
-  const categories = document.querySelectorAll(".category");
-
-  searchBox.addEventListener("input", function () {
-    const searchText = this.value.toLowerCase();
-    categories.forEach(function (category) {
-      category.style.display =
-        category.textContent.toLowerCase().includes(searchText)
-        ? "block" : "none";
-    });
-  });
-</script>
 
 </body>
 </html>
